@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: kfc-kitchen
+    runtime: node
+    plan: free
+    autoDeploy: true
+    buildCommand: npm install --include=dev --no-audit --no-fund && npm run build
+    startCommand: NODE_ENV=production npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.22.0
+      - key: KFC_SESSION_SECRET
+        generateValue: true

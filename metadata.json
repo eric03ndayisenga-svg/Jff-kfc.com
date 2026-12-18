@@ -1,0 +1,6 @@
+{
+  "name": "KFC",
+  "description": "KFC — Crispy Kitchen, Express Delivery & Daily Rewards. Receive RWF 1,750 welcome bonus + 2 Lucky Wheel spins, activate KFC VIP1–VIP10 for 365-day daily returns, and withdraw 24/7 via MTN MoMo or Airtel Money.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
